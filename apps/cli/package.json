@@ -1,0 +1,17 @@
+{
+  "name": "@devagent/cli",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "devagent": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "dev": "tsx --conditions=@devagent/source src/index.ts"
+  },
+  "dependencies": {
+    "@devagent/core": "workspace:*"
+  }
+}
