@@ -9,5 +9,6 @@ export {
   loadConfig,
 } from './config.js';
 export type { Config, LoadConfigOptions } from './config.js';
+export { Conversation } from './conversation.js';
 
 export * from './llm/index.js';
